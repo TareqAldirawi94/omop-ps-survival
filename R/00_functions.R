@@ -19,8 +19,6 @@ run_sql_script <- function(con, sql) {
 smd <- function(x, treat, w = rep(1, length(x))) {
   m1 <- weighted.mean(x[treat == 1], w[treat == 1])
   m0 <- weighted.mean(x[treat == 0], w[treat == 0])
-  v1 <- sum(w[treat == 1] * (x[treat == 1] - m1)^2) / sum(w[treat == 1])
-  v0 <- sum(w[treat == 0] * (x[treat == 0] - m0)^2) / sum(w[treat == 0])
   # pooled SD from the unweighted sample, so before/after values are comparable
   s1 <- var(x[treat == 1]); s0 <- var(x[treat == 0])
   denom <- sqrt((s1 + s0) / 2)
