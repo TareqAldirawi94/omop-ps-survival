@@ -1,0 +1,4 @@
+"model","features_offered","features_used","auc","equipoise","max_abs_smd_after","n_features_smd_over_0.1"
+"Simple PS (hand-picked, prior year)",13,13,0.593,0.938,0.262,5
+"Large-scale PS (lasso only)",202,6,0.633,1,0.126,3
+"Large-scale PS (hybrid, primary)",202,37,0.638,0.835,0.126,3

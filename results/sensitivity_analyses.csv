@@ -1,0 +1,10 @@
+"analysis","n","events","HR","lower95","upper95","p_value"
+"Crude (no adjustment)",2630,479,1.35,1.1,1.65,0.0045
+"Simple PS (hand-picked, prior year), IPTW",2630,479,1.35,1.09,1.66,0.0052
+"Large-scale PS (lasso only), IPTW",2630,479,1.21,0.98,1.5,0.077
+"PRIMARY: large-scale PS (hybrid), IPTW",2630,479,1.14,0.92,1.42,0.23
+"Hybrid PS IPTW + outcome-model adjustment for 3 residually imbalanced features",2630,479,1.15,0.92,1.42,0.22
+"Hybrid PS, overlap weights",2630,479,0.99,0.8,1.23,0.96
+"Hybrid PS, IPTW after trimming to PS 0.1-0.9",2593,466,1.09,0.87,1.36,0.46
+"Hybrid PS, 1:1 caliper matching (own code)",1658,238,0.91,0.71,1.17,0.46
+"Hybrid PS, 1:1 caliper matching (MatchIt cross-check)",1658,240,0.93,0.72,1.19,0.55
