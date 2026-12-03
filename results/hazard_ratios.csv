@@ -1,0 +1,4 @@
+"analysis","n","HR","lower95","upper95","p_value"
+"Crude",2630,1.347,1.098,1.652,0.004
+"IPTW (stabilized, truncated), robust SE",2630,1.349,1.093,1.664,0.005
+"1:1 PS matched, pair-clustered SE",1658,1.123,0.883,1.429,0.343
